@@ -735,7 +735,7 @@ export function ChatSettingsPanel({
               </div>
               <div className="w-full min-w-0">
                 <Select
-                  value={kvCacheDtype ?? "f16"}
+                  value={kvCacheDtype ?? "turbo3"}
                   onValueChange={(v) => {
                     setKvCacheDtype(v === "f16" ? null : v);
                   }}
@@ -749,6 +749,8 @@ export function ChatSettingsPanel({
                     <SelectItem value="q8_0">q8_0</SelectItem>
                     <SelectItem value="q5_1">q5_1</SelectItem>
                     <SelectItem value="q4_1">q4_1</SelectItem>
+                    <SelectItem value="turbo4">turbo4</SelectItem>
+                    <SelectItem value="turbo3">turbo3</SelectItem>
                   </SelectContent>
                 </Select>
               </div>

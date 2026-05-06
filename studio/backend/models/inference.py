@@ -45,7 +45,7 @@ class LoadRequest(BaseModel):
     )
     cache_type_kv: Optional[str] = Field(
         None,
-        description = "KV cache data type for both K and V (e.g. 'f16', 'bf16', 'q8_0', 'q4_1', 'q5_1')",
+        description = "KV cache data type for both K and V (e.g. 'f16', 'bf16', 'q8_0', 'q4_1', 'q5_1', 'turbo4', 'turbo3')",
     )
     gpu_ids: Optional[List[int]] = Field(
         None,
@@ -193,7 +193,7 @@ class LoadResponse(BaseModel):
     )
     cache_type_kv: Optional[str] = Field(
         None,
-        description = "KV cache data type for K and V (e.g. 'f16', 'bf16', 'q8_0')",
+        description = "KV cache data type for K and V (e.g. 'f16', 'bf16', 'q8_0', 'turbo4', 'turbo3')",
     )
     chat_template: Optional[str] = Field(
         None,

@@ -1082,6 +1082,8 @@ class LlamaCppBackend:
             "q4_1": 0.625,
             "q4_0": 0.5625,
             "iq4_nl": 0.5625,
+            "turbo4": 0.5263,
+            "turbo3": 0.4348,
         }.get(cache_type_kv or "f16", 2.0)
 
         slots = max(1, n_parallel)
@@ -2160,6 +2162,8 @@ class LlamaCppBackend:
                 "q5_1",
                 "iq4_nl",
                 "f32",
+                "turbo4",
+                "turbo3",
             }
             if cache_type_kv and cache_type_kv in _valid_cache_types:
                 cmd.extend(
